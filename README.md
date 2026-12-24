@@ -1,12 +1,14 @@
-Random Forest & XGBoost Machine Learning Project
+**Random Forest & XGBoost Machine Learning Project
+**
 
-Project Overview
-
+**Project Overview
+**
 This project demonstrates the implementation of Random Forest and XGBoost machine learning algorithms using Python.
 
 The project uses a classification dataset to train models, make predictions, and evaluate their performance.
 
-Technologies Used
+
+**Technologies Used**
 
 Python
 
@@ -44,8 +46,8 @@ Model evaluation
 
 Interactive Streamlit web application
 
-Project Structure
-
+**Project Structure
+**
 Random_Forest_Project/
 │
 ├── app.py
@@ -67,10 +69,16 @@ Deployment
 
 The application is deployed using Streamlit Community Cloud.
 
-Author
+**Stremlit Application
+**
+https://loanapproveprediction.streamlit.app/
 
+
+
+**Author
+**
 Mohsin Sabasara
 
-License
-
+**License
+**
 This project is created for educational and learning purposes.
